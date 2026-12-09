@@ -8,7 +8,7 @@ Desarrollo de Aplicaciones Web (DAW)
 Contenido
 Carpeta	Descripción
 UT01	Ejercicios básicos de Python
-UT02	Estructuras de control y excepciones
+| UT02 | Estructuras de control, excepciones y ampliaciones |
 Ejecución
 Crear entorno virtual:
 
