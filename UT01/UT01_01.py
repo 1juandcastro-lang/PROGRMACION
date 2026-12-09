@@ -47,5 +47,4 @@ if __name__ == "__main__":
 #En la linea 3 tiene una importacion
 #En la linea 5 tiene una constante
 #No contiene definiciones
-#En la linea 7 contiene un bloque principal
-
+#En la linea 7 contiene un bloque principa
