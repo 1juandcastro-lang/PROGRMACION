@@ -22,3 +22,4 @@ python nombre_archivo.py
 
 Repositorio creado para la práctica de Git.
 Práctica realizada con Git y VSCodium
+Práctica de control de versiones con Git.
