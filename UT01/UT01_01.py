@@ -41,6 +41,7 @@ CARAS = 6
 if __name__ == "__main__":
     tirada = random.randint(1, CARAS)
     print("Ha salido un", tirada)
+    print("Prueba Git")
 
 #Tiene documentaciones
 #En la linea 3 tiene una importacion
