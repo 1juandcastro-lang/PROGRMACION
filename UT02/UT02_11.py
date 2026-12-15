@@ -7,32 +7,41 @@ VICTORIA = 3
 victoria_jugador = 0
 victoria_ordenador = 0
 
-while VICTORIA > victoria_jugador and victoria_ordenador < VICTORIA:
+while victoria_jugador < VICTORIA and victoria_ordenador < VICTORIA:
 
-    print(f"{'Menu':*^20}")
+    print(f"\n{'MENÚ':*^20}")
 
-    #Momento de eleccion de opciones
+    usuario = int(input("1. Piedra\n2. Papel\n3. Tijera\nElige: "))
 
+    while usuario not in (1, 2, 3):
+        usuario = int(input("Opción no válida. Elige 1, 2 o 3: "))
 
-    usuario = int(input(f" 1. Tijera 2. Papel 3. Piedra"))
     ordenador = random.randint(1, 3)
-    print(f"El ordenador saca {ordenador}")
 
-    #Mecanica de empate
+    match ordenador:
+        case 1:
+            print("El ordenador saca Piedra")
+        case 2:
+            print("El ordenador saca Papel")
+        case 3:
+            print("El ordenador saca Tijera")
 
-    if usuario == 1 and ordenador == 1 or usuario == 2 and ordenador == 2 or usuario == 3 and ordenador == 3:
-        print("Empate: se repite la partida.")
+    if usuario == ordenador:
+        print("Empate. No cuenta.")
 
-    elif (ordenador == 1 and usuario == 2 or
-          ordenador == 3 and usuario == 1 or
-          ordenador == 2 and usuario == 3) :
-            print(f"{'Gana el ordenador'}")
-            victoria_ordenador += 1
+    elif ((usuario == 1 and ordenador == 3) or
+          (usuario == 2 and ordenador == 1) or
+          (usuario == 3 and ordenador == 2)):
+        print("Ganas esta partida.")
+        victoria_jugador += 1
 
-    elif (usuario == 1 and ordenador == 2 or
-          usuario == 3 and usuario == 1 or
-          usuario == 2 and ordenador == 3) :
-            print(f"{'Ganas esta partida'}")
-            victoria_jugador += 1
-    else :
-        print(f"{'empate'}")
+    else:
+        print("Gana el ordenador.")
+        victoria_ordenador += 1
+
+    print(f"Marcador -> Jugador: {victoria_jugador} | Ordenador: {victoria_ordenador}")
+
+if victoria_jugador == VICTORIA:
+    print("\n¡Has ganado la serie!")
+else:
+    print("\nEl ordenador ha ganado la serie.")

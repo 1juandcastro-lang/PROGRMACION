@@ -1,27 +1,34 @@
-Ejercicios de Programación
-Alumno
+Control de aforo
+Programa de consola que controla el aforo de una sala.
+
+Permite registrar la entrada y salida de personas sin superar el aforo máximo ni bajar de cero.
+
+Requisitos
+Python 3.10 o superior.
+No requiere librerías externas.
+Uso
+Windows
+python UT02_A17.py
+Linux
+python3 UT02_A17.py
+Opciones
+Opción	Acción
+1	Entra una persona
+2	Sale una persona
+0	Termina el programa
+Ejemplo de ejecución
+1. Entra  2. Sale  0. Terminar
+Opción: 1
+Personas en la sala: 1
+
+1. Entra  2. Sale  0. Terminar
+Opción: 1
+Personas en la sala: 2
+
+1. Entra  2. Sale  0. Terminar
+Opción: 1
+Aforo completo.
+Autoría
 Juan Diego Castro Quiroga
 
-Ciclo
-Desarrollo de Aplicaciones Web (DAW)
-
-Contenido
-Carpeta	Descripción
-UT01	Ejercicios básicos de Python
-| UT02 | Estructuras de control, excepciones y ampliaciones |
-Ejecución
-Crear entorno virtual:
-
-python -m venv .venv
-Activar entorno virtual:
-
-.venv\Scripts\activate
-Ejecutar un programa:
-
-python nombre_archivo.py
-CAMBIO RAMA UT03
-CAMBIO MAIN
-
-Repositorio creado para la práctica de Git.
-Práctica realizada con Git y VSCodium
-Práctica de control de versiones con Git.
+Programación - DAW
